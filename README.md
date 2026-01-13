@@ -1,1 +1,1 @@
-# Tarifit-Semantic-Search-V2
+# Tarifit-Semantic-Search-V1
